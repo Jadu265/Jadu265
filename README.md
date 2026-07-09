@@ -127,7 +127,7 @@ AI/ML engineer and Computer Science student from Bangladesh, focused on building
 
 # 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=fahim202342&theme=react-dark&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jadu265&theme=react-dark&hide_border=true)
 
 ---
 
