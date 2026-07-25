@@ -2,9 +2,9 @@
 
 # Hi, I'm Md. Jahad Hossain 👋
 
-### Software Developer | Django & Automation
+### AI/ML Engineer | Django & Automation
 
-*Building practical, real-world web apps — from Django-based tools to automation scripts and small full-stack projects*
+*Building production-grade AI systems — from RAG pipelines and multi-agent architectures to real-time computer vision — that turn data into real-world impact*
 
 </div>
 
@@ -63,28 +63,66 @@ Once it runs once, the SVG above will start reflecting your actual contribution 
 
 ## 👨‍💻 About Me
 
-I'm a developer building practical web applications and automation tools, with a focus on **Django** and Python-based projects. My repos span form automation, personal finance tracking, and interview-prep style apps — small, functional projects I've built and shipped rather than just tutorials.
+AI/ML engineer and Computer Science student from Bangladesh, focused on building **production-grade** intelligent systems rather than just notebooks. I work across the full stack of modern AI — deep learning & computer vision on one side, and LLMs, RAG, and multi-agent architectures on the other.
 
-- 🐍 Comfortable in Python, with Django as my main web framework
-- 📄 Experience building form-automation and data-entry tools
-- 💰 Built personal finance / cash-management tooling
-- 🌐 Also work with HTML/Dart for lighter front-end and app projects
-- 📚 I write and maintain deployment guides to help others ship Django projects
+**What I bring to the table:**
 
-*Currently expanding into more full-stack and applied AI/ML work.*
+- 🧠 Strong foundation in Machine Learning, Deep Learning & Computer Vision (CNNs, Transfer Learning, YOLO)
+- 🤖 Hands-on experience building multi-agent LLM systems with LangChain, LangGraph, RAG pipelines, and vector databases (ChromaDB, Qdrant)
+- 🔐 Backend engineering with FastAPI/Django — JWT auth, RBAC, async SQLAlchemy, PHI/data encryption, audit logging
+- 🌏 Building bilingual (Bengali/English) AI systems for real-world, localized use cases
+- 🐳 Comfortable shipping — Docker Compose orchestration, deployment pipelines (Flask, Gradio, FastAPI)
+- 🚀 Currently deepening expertise in LLMOps and agentic system design
+
+*Always learning, experimenting, and shipping with Artificial Intelligence.*
 
 ---
 
-## 🛠️ Tech Stack & Tools
+# 🛠️ Tech Stack & Tools
 
+## Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
+
+## Machine Learning & Deep Learning
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+---
+
+## AI & Computer Vision
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Object%20Detection-black?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-Deep%20Learning-blue?style=for-the-badge)
+![Keras Tuner](https://img.shields.io/badge/Keras%20Tuner-Hyperparameter%20Tuning-red?style=for-the-badge)
+
+---
+## Generative AI, LLMs & Agents
+![LangChain](https://img.shields.io/badge/LangChain-Generative%20AI-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-purple?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A0DAD?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20DB-orange?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-DC244C?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-Large%20Language%20Models-FF6F00?style=for-the-badge)
+
+---
+
+## Backend, Auth & Deployment
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-RBAC%20%26%20Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📌 Repositories
 
